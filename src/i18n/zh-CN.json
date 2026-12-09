@@ -1,0 +1,4 @@
+{
+  "meta.title": "初始化样式",
+  "meta.description": "Uilo 初始化样式：引入 design tokens，默认只初始化 Uilo 组件自身样式，可按配置开启全站初始化。"
+}

@@ -1,0 +1,4 @@
+{
+  "meta.title": "Base style",
+  "meta.description": "Uilo base styles: loads design tokens and initializes Uilo components by default, with optional site-wide initialization."
+}
