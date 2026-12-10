@@ -30,7 +30,8 @@
     "postinstall": "uilo-rules index --write",
     "changelog": "pnpm changelog:en && pnpm changelog:zh",
     "changelog:en": "conventional-changelog -p conventionalcommits -r 0 -o CHANGELOG.md",
-    "changelog:zh": "conventional-changelog -p conventionalcommits -r 0 -n changelog.zh-CN.config.mjs -o CHANGELOG.zh-CN.md"
+    "changelog:zh": "conventional-changelog -p conventionalcommits -r 0 -n changelog.zh-CN.config.mjs -o CHANGELOG.zh-CN.md",
+    "release": "uilo-release"
   },
   "dependencies": {
     "@uilo/kit-tokens": "^0.1.1"
@@ -49,7 +50,8 @@
     "stylelint": "^16.12.0",
     "typescript": "^5.7.2",
     "vite": "^6.0.5",
-    "vitest": "^2.1.8"
+    "vitest": "^2.1.8",
+    "@uilo/cli-publish": "^0.1.0"
   },
   "engines": {
     "node": ">=24"
