@@ -25,7 +25,7 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "ci": "uilo-ci",
-    "test:rules": "uilo-rules check",
+    "test:rules": "uilo-rules index --write && uilo-rules check",
     "prepare": "simple-git-hooks",
     "changelog": "pnpm changelog:en && pnpm changelog:zh",
     "changelog:en": "conventional-changelog -p conventionalcommits -r 0 -o CHANGELOG.md",
