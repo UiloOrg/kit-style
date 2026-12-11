@@ -1,3 +1,3 @@
-import { defineTokensConfig } from '@uilo/cli-config';
+import { defineTokensConfig } from '@uilo/config';
 
 export default defineTokensConfig();
