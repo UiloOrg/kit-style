@@ -13,10 +13,10 @@ English | [简体中文](https://github.com/UiloOrg/kit-style/blob/main/README.z
 
 Uilo base styles: loads design tokens and initializes Uilo components by default, with optional site-wide initialization.
 
-- Category：Foundations
-- Since：0.1.0
-- Repository：[UiloOrg/kit-style](https://github.com/UiloOrg/kit-style)
-- Documentation：[uilo.dev/components/kit-style](https://uilo.dev/components/kit-style)
+- Category: Commons
+- Since: 0.1.2
+- Repository: [UiloOrg/kit-style](https://github.com/UiloOrg/kit-style)
+- Documentation: [uiloorg.github.io/kit/components/kit-style](https://uiloorg.github.io/kit/components/kit-style)
 
 ## Install
 
