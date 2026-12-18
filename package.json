@@ -47,8 +47,9 @@
     "vite": "^6.0.5",
     "vitest": "^2.1.8",
     "@uilo/cli-publish": "^0.1.2",
-    "@uilo/config": "^0.2.0",
-    "@uilo/cli-rules": "^0.2.0"
+    "@uilo/config": "^0.2.12",
+    "@uilo/cli-rules": "^0.2.0",
+    "@uilo/cli-ci": "^0.1.0"
   },
   "engines": {
     "node": ">=24"
