@@ -78,4 +78,15 @@ describe('初始化样式', () => {
     expect(getStyleMode()).toBe('scoped');
     expect(root.hasAttribute('data-uilo-style')).toBe(false);
   });
+
+  it('setStyleMode 恢复到宿主原有的作用域属性', () => {
+    root.setAttribute('data-uilo-style', 'global');
+    const restore = setStyleMode('scoped');
+    expect(getStyleMode()).toBe('scoped');
+    expect(root.getAttribute('data-uilo-style')).toBe('scoped');
+
+    restore();
+    expect(getStyleMode()).toBe('global');
+    expect(root.getAttribute('data-uilo-style')).toBe('global');
+  });
 });
