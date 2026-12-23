@@ -9,8 +9,6 @@
 
 [English](https://github.com/UiloOrg/kit-style/blob/main/README.md) | 简体中文
 
-> 自动生成，请修改包内 `content/zh-CN.md` 后运行 `pnpm docs:gen`。
-
 Uilo 初始化样式：引入 design tokens，默认只初始化 Uilo 组件自身样式，可按配置开启全站初始化。
 
 - 分类：通用

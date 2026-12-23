@@ -9,8 +9,6 @@
 
 English | [简体中文](https://github.com/UiloOrg/kit-style/blob/main/README.zh-CN.md)
 
-> Auto-generated. Edit `content/zh-CN.md` in this package, then run `pnpm docs:gen`.
-
 Uilo base styles: loads design tokens and initializes Uilo components by default, with optional site-wide initialization.
 
 - Category: Commons
