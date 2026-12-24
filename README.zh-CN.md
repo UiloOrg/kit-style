@@ -12,7 +12,6 @@
 Uilo 初始化样式：引入 design tokens，默认只初始化 Uilo 组件自身样式，可按配置开启全站初始化。
 
 - 分类：通用
-- 起始版本：0.1.2
 - 仓库：[UiloOrg/kit-style](https://github.com/UiloOrg/kit-style)
 - 文档：[uiloorg.github.io/kit/zh-CN/components/kit-style](https://uiloorg.github.io/kit/zh-CN/components/kit-style)
 
