@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/uilo-kit-lockup-dark.svg" />
-    <img src="./assets/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://uiloorg.github.io/kit/brand/uilo-kit-lockup-dark.svg" />
+    <img src="https://uiloorg.github.io/kit/brand/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
   </picture>
 </p>
 
@@ -98,7 +98,7 @@ getStyleMode(root?: HTMLElement): UiloStyleMode
 | --------- | ------------- | ------- | ----------- |
 | `root?`   | `HTMLElement` | —       | —           |
 
-**Returns**：`UiloStyleMode`
+**Returns**: `UiloStyleMode`
 
 #### `setStyleMode`
 
@@ -111,7 +111,7 @@ setStyleMode(mode: UiloStyleMode, options?: SetStyleModeOptions): (() => void)
 | `mode`     | `UiloStyleMode`       | —       | —           |
 | `options?` | `SetStyleModeOptions` | `{}`    | —           |
 
-**Returns**：`(() => void)`
+**Returns**: `(() => void)`
 
 ### Variables
 

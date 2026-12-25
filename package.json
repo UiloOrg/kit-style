@@ -1,7 +1,7 @@
 {
   "name": "@uilo/kit-style",
   "version": "1.0.0",
-  "description": "Uilo 初始化样式：tokens、全局 reset 与基础排版",
+  "description": "Uilo base styles: design tokens, global reset and base typography",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
