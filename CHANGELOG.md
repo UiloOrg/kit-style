@@ -1,8 +1,8 @@
-## 0.1.0 (2026-12-09)
+## [1.0.1](https://github.com/UiloOrg/kit-style/compare/v1.0.0...v1.0.1) (2026-12-28)
+
+## [1.0.0](https://github.com/UiloOrg/kit-style/compare/55a502dc9d7392da8f1940f0a34589ee5045dc29...v1.0.0) (2026-12-25)
 
 ### Features
 
-* **mobile:** 触屏 touch-action 与点击高亮处理 ([8d2d39b](https://github.com/UiloOrg/kit-style/commit/8d2d39bbc0fd9e4c3a4a31744dde393f8529f1c4))
-* **style:** 拆分全局/作用域/滚动条样式并新增样式模式 ([d290075](https://github.com/UiloOrg/kit-style/commit/d29007523d1e03eba95ee5501049ccdc499bedf1))
-* 初始化样式补焦点环兜底并统一组件焦点环 ([133950b](https://github.com/UiloOrg/kit-style/commit/133950b0936b69a8f4a80aff240697270ddf4b14))
-* 迁移 navigation 子库并更新文档预览与规则配置 ([b40a104](https://github.com/UiloOrg/kit-style/commit/b40a104b73a554bb14a8fcf3e65ced06918e3143))
+* 初始化 kit-style 独立仓库并接入 conventional-changelog 双语 ([55a502d](https://github.com/UiloOrg/kit-style/commit/55a502dc9d7392da8f1940f0a34589ee5045dc29))
+* 适配响应式单位、移动端交互与品牌资源 ([ca942c0](https://github.com/UiloOrg/kit-style/commit/ca942c0741c2e7c2973c4d2d88c42a896c9b87ed))
