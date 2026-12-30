@@ -29,7 +29,9 @@
     "prepare": "simple-git-hooks",
     "changelog": "pnpm changelog:en && pnpm changelog:zh",
     "changelog:en": "conventional-changelog -p conventionalcommits -r 0 -o CHANGELOG.md",
-    "changelog:zh": "conventional-changelog -p conventionalcommits -r 0 -n changelog.zh-CN.config.mjs -o CHANGELOG.zh-CN.md"
+    "changelog:zh": "conventional-changelog -p conventionalcommits -r 0 -n changelog.zh-CN.config.mjs -o CHANGELOG.zh-CN.md",
+    "prepack": "pnpm run build",
+    "prepublishOnly": "pnpm test"
   },
   "dependencies": {
     "@uilo/kit-tokens": "^1.0.0"
