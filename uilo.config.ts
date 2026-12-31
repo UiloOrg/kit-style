@@ -10,8 +10,13 @@ export default defineUiloConfig({
       slug: 'kit-style',
       siteId: 'kit',
       sitePath: 'components/kit-style',
-      category: {"zh-CN":"通用","en-US":"Commons"},
-      readmeBanner: {"light":"/brand/uilo-kit-lockup.svg","dark":"/brand/uilo-kit-lockup-dark.svg","alt":"Uilo Kit","width":168},
+      category: { 'zh-CN': '通用', 'en-US': 'Commons' },
+      readmeBanner: {
+        light: '/brand/uilo-kit-lockup.svg',
+        dark: '/brand/uilo-kit-lockup-dark.svg',
+        alt: 'Uilo Kit',
+        width: 168,
+      },
     },
   },
 });

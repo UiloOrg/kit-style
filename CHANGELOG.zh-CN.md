@@ -4,5 +4,5 @@
 
 ### 新功能
 
-* 初始化 kit-style 独立仓库并接入 conventional-changelog 双语 ([55a502d](https://github.com/UiloOrg/kit-style/commit/55a502dc9d7392da8f1940f0a34589ee5045dc29))
-* 适配响应式单位、移动端交互与品牌资源 ([ca942c0](https://github.com/UiloOrg/kit-style/commit/ca942c0741c2e7c2973c4d2d88c42a896c9b87ed))
+- 初始化 kit-style 独立仓库并接入 conventional-changelog 双语 ([55a502d](https://github.com/UiloOrg/kit-style/commit/55a502dc9d7392da8f1940f0a34589ee5045dc29))
+- 适配响应式单位、移动端交互与品牌资源 ([ca942c0](https://github.com/UiloOrg/kit-style/commit/ca942c0741c2e7c2973c4d2d88c42a896c9b87ed))
