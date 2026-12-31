@@ -1,8 +1,4 @@
-import {
-  DEFAULT_UILO_STYLE_MODE,
-  getStyleMode,
-  setStyleMode,
-} from '@uilo/kit-style';
+import { DEFAULT_UILO_STYLE_MODE, getStyleMode, setStyleMode } from '@uilo/kit-style';
 
 const output = (id: string): HTMLElement => {
   const element = document.getElementById(id);
@@ -95,10 +91,7 @@ const apiCase = (): void => {
   restorePrevious();
   const restored = root.getAttribute('data-uilo-style');
   root.removeAttribute('data-uilo-style');
-  write(
-    'result-api',
-    `${initial}|${applied}|${cleared}|${scoped}|${restored}`,
-  );
+  write('result-api', `${initial}|${applied}|${cleared}|${scoped}|${restored}`);
 };
 
 output('check-css').addEventListener('click', cssCase);
