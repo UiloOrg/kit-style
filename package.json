@@ -31,7 +31,7 @@
     "changelog:en": "conventional-changelog -p conventionalcommits -r 0 -o CHANGELOG.md",
     "changelog:zh": "conventional-changelog -p conventionalcommits -r 0 -n changelog.zh-CN.config.mjs -o CHANGELOG.zh-CN.md",
     "prepack": "pnpm run build",
-    "prepublishOnly": "pnpm test"
+    "prepublishOnly": "uilo-release prepublish-guard"
   },
   "dependencies": {
     "@uilo/kit-tokens": "^1.0.0"
@@ -49,7 +49,9 @@
     "stylelint": "^16.12.0",
     "typescript": "^5.7.2",
     "vite": "^6.0.5",
-    "vitest": "^2.1.8"
+    "vitest": "^2.1.8",
+    "simple-git-hooks": "^2.11.1",
+    "@uilo/cli-publish": "^1.0.0"
   },
   "engines": {
     "node": ">=24"
@@ -63,5 +65,8 @@
   "publishConfig": {
     "access": "public"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "simple-git-hooks": {
+    "pre-push": "pnpm run ci"
+  }
 }
